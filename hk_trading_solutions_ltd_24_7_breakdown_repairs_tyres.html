@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HK TRADING SOLUTIONS LTD | 24/7 Breakdown, Repairs &amp; Tyres — Melton Mowbray</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            slate: {
+              850: '#162032',
+              925: '#0a101d',
+              950: '#060912',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b1120;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+
+    .uk-plate {
+      font-family: 'Inter', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      letter-spacing: 0.08em;
+    }
+
+    @keyframes kenBurnsMotion {
+      0% {
+        transform: scale(1.0) translate3d(0, 0, 0);
+      }
+      50% {
+        transform: scale(1.07) translate3d(-1.4%, -0.8%, 0);
+      }
+      100% {
+        transform: scale(1.0) translate3d(0, 0, 0);
+      }
+    }
+
+    .hero-ken-burns {
+      animation: kenBurnsMotion 18s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeSlideUp 0.25s ease-out forwards;
+    }
+
+    input[type="range"].hk-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 9999px;
+      background: #1e293b;
+      outline: none;
+    }
+    input[type="range"].hk-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #f59e0b;
+      border: 3px solid #090d16;
+      cursor: pointer;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+    }
+    input[type="range"].hk-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #f59e0b;
+      border: 3px solid #090d16;
+      cursor: pointer;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2.5 pointer-events-none max-w-md w-full px-4 sm:px-0"></div>
+
+  <!-- Top Status & Dispatch Strip -->
+  <div class="bg-slate-950 border-b border-slate-800/80 text-xs text-slate-300 py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          24/7 Flatbed Recovery Active
+        </span>
+        <span class="hidden sm:inline text-slate-600">•</span>
+        <span class="hidden md:inline text-slate-400">Base: Melton Mowbray, LE13 1SF</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-300">
+        <span class="text-slate-400 hidden sm:inline">Workshop Mon–Sat: 08:00 – 18:00</span>
+        <span class="font-bold text-amber-400">24/7 Line: 01664 550 999</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-slate-950/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 font-black text-base shadow-lg shadow-amber-500/20">
+          HK
+        </div>
+        <div>
+          <span class="block font-extrabold text-white tracking-tight leading-none text-sm sm:text-base">
+            HK TRADING SOLUTIONS LTD
+          </span>
+          <span class="block text-[11px] text-amber-400 font-semibold tracking-wider uppercase mt-0.5">
+            Melton Mowbray • LE13 1SF
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <button type="button" onclick="selectMainTabAndScroll('recovery')" class="hover:text-amber-400 transition cursor-pointer">
+          24/7 Recovery
+        </button>
+        <button type="button" onclick="selectMainTabAndScroll('repair')" class="hover:text-amber-400 transition cursor-pointer">
+          Repairs &amp; Labour
+        </button>
+        <button type="button" onclick="selectMainTabAndScroll('tyres')" class="hover:text-amber-400 transition cursor-pointer">
+          Tyres &amp; Balancing
+        </button>
+        <a href="#why-hk" class="hover:text-amber-400 transition">Why HK Trading</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="openRecoveryModal()" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-xl transition shadow-md shadow-amber-500/20 cursor-pointer">
+          Call Flatbed Now
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- DEDICATED HERO IMAGE SLIDESHOW BANNER (Unobstructed above the 3 main tabs) -->
+  <section id="top" class="relative w-full min-h-[420px] sm:min-h-[480px] lg:min-h-[520px] flex items-center overflow-hidden border-b border-slate-800 bg-slate-950">
+    <!-- Full-Bleed Slideshow Container -->
+    <div id="hero-slideshow-layers" class="absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+      <!-- Slide 1: Flatbed Recovery Truck on Road -->
+      <div class="hero-slide-layer absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100">
+        <img
+          src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1800&q=85"
+          onerror="this.onerror=null; this.src='https://placehold.co/1800x900/0f172a/f59e0b?text=24%2F7+Flatbed+Vehicle+Recovery+%E2%80%A2+Melton+Mowbray';"
+          alt="24/7 Flatbed Breakdown Recovery Truck"
+          class="w-full h-full object-cover object-center hero-ken-burns"
+        />
+      </div>
+
+      <!-- Slide 2: Modern Garage Mechanic Inspecting Car on Ramp -->
+      <div class="hero-slide-layer absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0">
+        <img
+          src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1800&q=85"
+          onerror="this.onerror=null; this.src='https://placehold.co/1800x900/0f172a/38bdf8?text=HK+Trading+Workshop+Repairs+%26+Diagnostics+%E2%80%A2+LE13';"
+          alt="Modern Garage Workshop Mechanic Servicing Vehicle"
+          class="w-full h-full object-cover object-center hero-ken-burns"
+        />
+      </div>
+
+      <!-- Slide 3: Performance Tyre & Wheel Balancing Bay -->
+      <div class="hero-slide-layer absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0">
+        <img
+          src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1800&q=85"
+          onerror="this.onerror=null; this.src='https://placehold.co/1800x900/0f172a/34d399?text=Tyre+Change+%26+Digital+Wheel+Balancing+%E2%80%A2+HK+Trading';"
+          alt="Tyre Fitting and Digital Wheel Balancing Bay"
+          class="w-full h-full object-cover object-center hero-ken-burns"
+        />
+      </div>
+
+      <!-- Multi-layered Contrast Scrims for Legible Typography + Vivid Imagery -->
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/65 to-slate-950/25"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-slate-950/45"></div>
+    </div>
+
+    <!-- Hero Foreground Content (Exact Unchanged Text) -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex flex-wrap items-center gap-2 bg-slate-950/80 backdrop-blur-md border border-slate-700/90 rounded-full px-3.5 py-1.5 text-xs font-semibold text-slate-200 mb-5 shadow-md">
+          <span class="text-amber-400 font-bold">Upfront Instant Pricing</span>
+          <span class="text-slate-500">•</span>
+          <span>Serving Melton Mowbray, Rutland, Leicester, Grantham &amp; A1/M1</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-black tracking-tight text-white leading-[1.1] drop-shadow">
+          Broken Down or Need a Repair? Get an Instant Price in Seconds.
+        </h1>
+
+        <p class="text-slate-200 text-base sm:text-lg mt-4 max-w-2xl leading-relaxed drop-shadow-sm">
+          Calculate exact 24/7 flatbed recovery costs from your breakdown location to our Melton Mowbray workshop—or build an itemised parts &amp; labour repair quote by vehicle model.
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom-Right Interactive Slideshow Indicator Controls -->
+    <div class="absolute bottom-4 right-4 sm:bottom-6 sm:right-8 z-20 flex items-center gap-3 bg-slate-950/80 backdrop-blur-md border border-slate-700/80 px-3.5 py-2 rounded-full shadow-lg">
+      <span id="slideshow-caption" class="text-[11px] font-semibold text-slate-200 hidden sm:inline">
+        24/7 Flatbed Recovery • Melton Mowbray &amp; A1/M1
+      </span>
+      <div class="flex items-center gap-2" role="group" aria-label="Hero slideshow controls">
+        <button type="button" onclick="goToSlide(0)" aria-label="Slide 1: 24/7 Recovery" class="hero-dot w-2.5 h-2.5 rounded-full bg-amber-400 scale-110 transition-all cursor-pointer"></button>
+        <button type="button" onclick="goToSlide(1)" aria-label="Slide 2: Workshop Repairs" class="hero-dot w-2.5 h-2.5 rounded-full bg-slate-500 hover:bg-slate-300 transition-all cursor-pointer"></button>
+        <button type="button" onclick="goToSlide(2)" aria-label="Slide 3: Tyres & Balancing" class="hero-dot w-2.5 h-2.5 rounded-full bg-slate-500 hover:bg-slate-300 transition-all cursor-pointer"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN ESTIMATOR WORKSPACE (3 Main Service Category Tabs Seated Directly Below the Hero Slideshow) -->
+  <section id="estimator-workspace" class="bg-slate-900 pt-8 pb-16 sm:pt-10 sm:pb-20 border-b border-slate-800 scroll-mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Horizontal 3-Pillar Service Selector Bar -->
+      <div role="tablist" aria-label="Main Garage and Recovery Services" class="grid grid-cols-1 sm:grid-cols-3 p-1.5 rounded-2xl bg-slate-950 border border-slate-800 mb-7 gap-1.5 shadow-xl">
+        <button
+          id="tab-btn-recovery"
+          role="tab"
+          aria-selected="true"
+          type="button"
+          onclick="switchMainTab('recovery')"
+          class="flex items-center justify-center gap-2.5 px-4 py-3.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+          </svg>
+          <span>24/7 Vehicle Recovery</span>
+        </button>
+
+        <button
+          id="tab-btn-repair"
+          role="tab"
+          aria-selected="false"
+          type="button"
+          onclick="switchMainTab('repair')"
+          class="flex items-center justify-center gap-2.5 px-4 py-3.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-slate-900 cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091.576.067 1.188-.14 1.743" />
+          </svg>
+          <span>Garage Repair, Parts &amp; Labour</span>
+        </button>
+
+        <button
+          id="tab-btn-tyres"
+          role="tab"
+          aria-selected="false"
+          type="button"
+          onclick="switchMainTab('tyres')"
+          class="flex items-center justify-center gap-2.5 px-4 py-3.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-slate-900 cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="4" />
+            <path stroke-linecap="round" d="M12 3v5M12 16v5M3 12h5M16 12h5" />
+          </svg>
+          <span>Tyre Change &amp; Wheel Balancing</span>
+        </button>
+      </div>
+
+      <!-- TAB PANEL 1: 24/7 VEHICLE RECOVERY COST ESTIMATOR -->
+      <div id="panel-recovery" class="grid lg:grid-cols-12 gap-6 items-start animate-fade-up">
+        <div class="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-6 shadow-2xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-white">Flatbed Recovery Cost Calculator</h2>
+              <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Destination: HK TRADING SOLUTIONS LTD, Melton Mowbray (LE13 1SF)</p>
+            </div>
+            <span class="text-xs font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full">
+              ETA ~25–45 mins locally
+            </span>
+          </div>
+
+          <!-- Distance Slider + Local Area Quick Presets -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="rec-distance-range" class="text-xs font-bold uppercase tracking-wider text-slate-300">
+                Distance to Melton Mowbray Garage
+              </label>
+              <span id="rec-distance-label" class="text-lg font-black text-amber-400">12 miles</span>
+            </div>
+            <input id="rec-distance-range" type="range" min="1" max="80" value="12" oninput="handleDistanceSliderInput()" class="w-full hk-slider" />
+            <div class="flex justify-between text-[11px] text-slate-500 mt-1">
+              <span>1 mi</span>
+              <span>25 mi</span>
+              <span>50 mi</span>
+              <span>80 mi</span>
+            </div>
+
+            <div class="mt-3">
+              <span class="block text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">Quick Local Area Presets:</span>
+              <div class="flex flex-wrap gap-1.5">
+                <button type="button" onclick="setRecoveryPreset('Melton Local (4 mi)', 4)" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 transition cursor-pointer">Melton (4m)</button>
+                <button type="button" onclick="setRecoveryPreset('Oakham / Rutland (11 mi)', 11)" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 transition cursor-pointer">Oakham (11m)</button>
+                <button type="button" onclick="setRecoveryPreset('Leicester (16 mi)', 16)" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 transition cursor-pointer">Leicester (16m)</button>
+                <button type="button" onclick="setRecoveryPreset('Grantham / A1 (16 mi)', 16)" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 transition cursor-pointer">Grantham (16m)</button>
+                <button type="button" onclick="setRecoveryPreset('Loughborough (17 mi)', 17)" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 transition cursor-pointer">Loughborough (17m)</button>
+                <button type="button" onclick="setRecoveryPreset('Nottingham (20 mi)', 20)" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 transition cursor-pointer">Nottingham (20m)</button>
+                <button type="button" onclick="setRecoveryPreset('M1 J21–J24 Corridor (24 mi)', 24)" class="px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 transition cursor-pointer">M1 J21–24 (24m)</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vehicle Class & Winch Status -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="rec-vehicle-type" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Vehicle Type &amp; Weight
+              </label>
+              <select id="rec-vehicle-type" onchange="updateRecoveryQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+                <option value="hatch" data-base="55" data-rate="2.10">Small Hatchback (Fiesta, Corsa, Polo)</option>
+                <option value="saloon" data-base="65" data-rate="2.35" selected>Saloon / Estate / Coupe (Golf, 3 Series)</option>
+                <option value="suv" data-base="78" data-rate="2.75">Large SUV / 4x4 / EV (Qashqai, Evoque)</option>
+                <option value="van" data-base="92" data-rate="3.20">Commercial Van / Camper (Transit, Sprinter)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="rec-winch-status" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Wheel &amp; Winch Situation
+              </label>
+              <select id="rec-winch-status" onchange="updateRecoveryQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+                <option value="free" data-fee="0" selected>Rolls freely &amp; steers normally</option>
+                <option value="locked" data-fee="35">Locked wheels / flat tyre / needs skates (+£35)</option>
+                <option value="ditch" data-fee="65">Soft verge / ditch / tight underground (+£65)</option>
+                <option value="evpark" data-fee="45">Electric / Auto stuck in Park / no power (+£45)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Callout Time & Repair Discount Toggle -->
+          <div class="grid sm:grid-cols-2 gap-4 items-center">
+            <div>
+              <label for="rec-time-band" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Time of Callout
+              </label>
+              <select id="rec-time-band" onchange="updateRecoveryQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+                <option value="day" data-mult="1.0" selected>Standard Day (08:00 – 18:00 Mon–Sat)</option>
+                <option value="evening" data-mult="1.2">Evening / Night Out-of-Hours (+20%)</option>
+                <option value="sunday" data-mult="1.25">Sunday / Bank Holiday Rate (+25%)</option>
+              </select>
+            </div>
+
+            <label class="flex items-start gap-3 bg-emerald-950/35 border border-emerald-500/35 rounded-xl p-3.5 cursor-pointer mt-2 sm:mt-5">
+              <input id="rec-repair-discount" type="checkbox" checked onchange="updateRecoveryQuote()" class="mt-0.5 w-4 h-4 accent-emerald-400 rounded" />
+              <div>
+                <span class="block text-xs font-bold text-emerald-300">Repair at HK Trading (-£20 Off)</span>
+                <span class="block text-[11px] text-slate-300 mt-0.5">Deduct £20 off recovery when repaired in our workshop</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Live Recovery Quote Card -->
+        <div class="lg:col-span-5 bg-slate-950 border border-amber-500/40 rounded-2xl p-5 sm:p-7 shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Instant Recovery Estimate</span>
+              <span id="rec-location-tag" class="text-xs text-slate-400 font-medium">Custom (12 mi)</span>
+            </div>
+
+            <div class="flex items-baseline gap-2 mb-5">
+              <span id="rec-total-price" class="text-4xl sm:text-5xl font-black text-white">£73.20</span>
+              <span class="text-xs text-slate-400">incl. VAT</span>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2.5 text-xs sm:text-sm mb-6">
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Base callout &amp; <span id="rec-miles-summary">12</span> miles:</span>
+                <span id="rec-base-mileage-cost" class="font-semibold text-white">£93.20</span>
+              </div>
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Winch / wheel handling:</span>
+                <span id="rec-winch-cost" class="font-semibold text-white">£0.00</span>
+              </div>
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Time-of-day adjustment:</span>
+                <span id="rec-time-cost" class="font-semibold text-white">£0.00</span>
+              </div>
+              <div id="rec-discount-row" class="flex justify-between text-emerald-400 font-semibold pt-1.5 border-t border-slate-800">
+                <span>HK Trading Workshop Repair Discount:</span>
+                <span>-£20.00</span>
+              </div>
+            </div>
+
+            <ul class="space-y-1.5 text-xs text-slate-400 mb-6">
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Full goods-in-transit &amp; motor trade insurance</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Soft-strap wheel tie-downs (zero alloy damage)</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> No hidden motorway hookup surprises</li>
+            </ul>
+          </div>
+
+          <button type="button" onclick="openRecoveryModal()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3.5 px-5 rounded-xl text-sm transition shadow-lg shadow-amber-500/20 cursor-pointer">
+            Request Recovery Dispatch Now →
+          </button>
+        </div>
+      </div>
+
+      <!-- TAB PANEL 2: GARAGE REPAIR, PARTS & LABOUR ESTIMATOR -->
+      <div id="panel-repair" class="hidden grid lg:grid-cols-12 gap-6 items-start animate-fade-up">
+        <div class="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-5 shadow-2xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-white">Garage Repair, Parts &amp; Labour</h2>
+              <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Itemised parts &amp; workshop labour estimate by vehicle &amp; fault</p>
+            </div>
+            <span class="text-xs font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full">
+              12-Month Parts &amp; Labour Warranty
+            </span>
+          </div>
+
+          <!-- UK VRM Lookup Helper -->
+          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-3.5">
+            <label for="rep-vrm-input" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
+              Optional UK Registration Lookup (Sample Helper)
+            </label>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <div class="flex items-stretch rounded-xl overflow-hidden border-2 border-slate-700 focus-within:border-amber-400 bg-amber-400 flex-1">
+                <div class="bg-blue-800 text-white px-2.5 flex items-center justify-center text-[11px] font-black">UK</div>
+                <input id="rep-vrm-input" type="text" maxlength="8" placeholder="e.g. MK21 HKT" class="uk-plate w-full bg-amber-400 text-slate-950 placeholder-slate-700/70 font-black text-base px-3 py-2 uppercase outline-none" />
+              </div>
+              <button type="button" onclick="simulateVrmLookup()" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition whitespace-nowrap cursor-pointer">
+                Lookup Reg
+              </button>
+            </div>
+            <p id="rep-vrm-feedback" class="text-xs text-slate-400 mt-2">
+              Enter a UK plate to match a sample vehicle profile or pick your model below.
+            </p>
+          </div>
+
+          <!-- Vehicle Model & Parts Quality -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="rep-vehicle-model" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Vehicle Model &amp; Complexity
+              </label>
+              <select id="rep-vehicle-model" onchange="updateRepairQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+                <option value="fiesta" data-mult="0.92" data-label="Ford Fiesta 1.0 EcoBoost">Ford Fiesta 1.0 EcoBoost</option>
+                <option value="corsa" data-mult="0.90" data-label="Vauxhall Corsa 1.2">Vauxhall Corsa 1.2</option>
+                <option value="golf" data-mult="1.05" data-label="VW Golf 1.5 TSI / 2.0 TDI" selected>VW Golf 1.5 TSI / 2.0 TDI</option>
+                <option value="qashqai" data-mult="1.12" data-label="Nissan Qashqai 1.3 / 1.5">Nissan Qashqai 1.3 / 1.5</option>
+                <option value="bmw3" data-mult="1.28" data-label="BMW 320d / 3 Series">BMW 320d / 3 Series</option>
+                <option value="merc-c" data-mult="1.32" data-label="Mercedes-Benz C220d / C-Class">Mercedes-Benz C220d / C-Class</option>
+                <option value="evoque" data-mult="1.38" data-label="Range Rover Evoque / SUV">Range Rover Evoque / SUV</option>
+                <option value="transit" data-mult="1.22" data-label="Ford Transit Custom Van">Ford Transit Custom Van</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Parts Quality Tier
+              </label>
+              <div class="grid grid-cols-2 gap-2 bg-slate-900 p-1 rounded-xl border border-slate-800">
+                <button type="button" id="parts-tier-aftermarket" onclick="setPartsTier('aftermarket')" class="py-2.5 px-2.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition cursor-pointer">
+                  Premium Aftermarket
+                </button>
+                <button type="button" id="parts-tier-oem" onclick="setPartsTier('oem')" class="py-2.5 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition cursor-pointer">
+                  Genuine OEM Spec
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Primary Repair Area Selector -->
+          <div>
+            <label for="rep-area-select" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+              Primary Repair / Diagnostic Area
+            </label>
+            <select id="rep-area-select" onchange="updateRepairQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+              <option value="brakes_pads" data-parts="65" data-hours="1.0" data-name="Front Brake Pads Replacement">Front Brake Pads Replacement</option>
+              <option value="brakes_full" data-parts="155" data-hours="1.5" data-name="Front Brake Discs & Pads Kit" selected>Front Brake Discs &amp; Pads Kit</option>
+              <option value="service_interim" data-parts="95" data-hours="1.2" data-name="Interim Oil & Filter Service">Interim Oil &amp; Filter Service</option>
+              <option value="service_major" data-parts="185" data-hours="2.2" data-name="Full Major Service & Inspection">Full Major Service &amp; Inspection</option>
+              <option value="suspension" data-parts="140" data-hours="1.8" data-name="Suspension Arm / Coil Spring / Shock">Suspension Arm / Coil Spring / Shock</option>
+              <option value="exhaust_dpf" data-parts="165" data-hours="1.5" data-name="Exhaust / Sensor / Emissions Fault">Exhaust / Sensor / Emissions Fault</option>
+              <option value="clutch" data-parts="340" data-hours="4.5" data-name="Clutch Kit & Slave Cylinder">Clutch Kit &amp; Slave Cylinder</option>
+              <option value="cambelt" data-parts="260" data-hours="4.0" data-name="Cambelt / Timing Belt & Water Pump">Cambelt / Timing Belt &amp; Water Pump</option>
+              <option value="diagnostic" data-parts="0" data-hours="0.8" data-name="Dealer-Level Fault Diagnostic & Quote">Dealer-Level Fault Diagnostic &amp; Quote</option>
+            </select>
+          </div>
+
+          <!-- Custom Fault Description -->
+          <div>
+            <label for="rep-fault-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+              Describe the Fault or Extra Symptoms (Optional)
+            </label>
+            <textarea id="rep-fault-notes" rows="2" placeholder="e.g. Squealing under braking at 30mph, amber engine light on, or knocking over speed bumps..." class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 outline-none"></textarea>
+          </div>
+        </div>
+
+        <!-- Live Repair Quote Card -->
+        <div class="lg:col-span-5 bg-slate-950 border border-amber-500/40 rounded-2xl p-5 sm:p-7 shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Itemised Repair Guide</span>
+              <span id="rep-tier-badge" class="text-xs font-semibold text-slate-300 bg-slate-900 border border-slate-700 px-2.5 py-0.5 rounded-full">
+                Premium Aftermarket
+              </span>
+            </div>
+
+            <p id="rep-selected-vehicle-label" class="text-xs text-slate-400 mb-2">VW Golf 1.5 TSI / 2.0 TDI • Front Brake Discs &amp; Pads Kit</p>
+
+            <div class="flex items-baseline gap-2 mb-5">
+              <span id="rep-total-price" class="text-4xl sm:text-5xl font-black text-white">£274.39</span>
+              <span class="text-xs text-slate-400">est. total</span>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2.5 text-xs sm:text-sm mb-6">
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Estimated Parts:</span>
+                <span id="rep-parts-cost" class="font-semibold text-white">£170.89</span>
+              </div>
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Workshop Labour (<span id="rep-hours-label">1.5</span>h @ £65/hr):</span>
+                <span id="rep-labour-cost" class="font-semibold text-white">£97.50</span>
+              </div>
+              <div class="flex justify-between text-emerald-400 text-xs pt-2 border-t border-slate-800">
+                <span>Health Check &amp; Video Inspection:</span>
+                <span class="font-bold">Included Free</span>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-400 leading-relaxed mb-6">
+              We confirm exact part numbers against your chassis/reg before ordering and call if anything additional is spotted on the ramp.
+            </p>
+          </div>
+
+          <button type="button" onclick="openRepairBookingModal()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3.5 px-5 rounded-xl text-sm transition shadow-lg shadow-amber-500/20 cursor-pointer">
+            Book Workshop Repair Slot →
+          </button>
+        </div>
+      </div>
+
+      <!-- TAB PANEL 3: TYRE CHANGE & WHEEL BALANCING ESTIMATOR -->
+      <div id="panel-tyres" class="hidden grid lg:grid-cols-12 gap-6 items-start animate-fade-up">
+        <div class="lg:col-span-7 bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-5 shadow-2xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-white">Tyre Change &amp; Wheel Balancing</h2>
+              <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Includes digital wheel balancing, new rubber valve &amp; eco casing disposal</p>
+            </div>
+            <span class="text-xs font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-3 py-1 rounded-full">
+              Free Wheel Balancing Included
+            </span>
+          </div>
+
+          <!-- Vehicle Model Auto-Suggest + Exact Tyre Size -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="tyre-vehicle-model" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Vehicle Model (Auto-Suggests Size)
+              </label>
+              <select id="tyre-vehicle-model" onchange="applyTyreAutoSuggest()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+                <option value="205/55 R16" data-label="VW Golf / Ford Focus (205/55 R16)" selected>VW Golf / Ford Focus (205/55 R16)</option>
+                <option value="195/65 R15" data-label="Small Hatch / City Car (195/65 R15)">Small Hatch / City Car (195/65 R15)</option>
+                <option value="205/45 R17" data-label="Sporty Hatch / Fiesta ST-Line (205/45 R17)">Sporty Hatch / Fiesta ST-Line (205/45 R17)</option>
+                <option value="225/45 R17" data-label="Saloon / A3 / Octavia (225/45 R17)">Saloon / A3 / Octavia (225/45 R17)</option>
+                <option value="225/40 R18" data-label="Performance Hatch / BMW 1/3 (225/40 R18)">Performance Hatch / BMW 1/3 (225/40 R18)</option>
+                <option value="215/60 R17" data-label="Crossover SUV / Qashqai (215/60 R17)">Crossover SUV / Qashqai (215/60 R17)</option>
+                <option value="235/55 R19" data-label="Large SUV / Tucson / Evoque (235/55 R19)">Large SUV / Tucson / Evoque (235/55 R19)</option>
+                <option value="215/65 R16C" data-label="Commercial Van / Transit (215/65 R16C)">Commercial Van / Transit (215/65 R16C)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="tyre-size-select" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Exact Tyre Size (Sidewall)
+              </label>
+              <select id="tyre-size-select" onchange="updateTyreQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white font-semibold outline-none">
+                <option value="195/65 R15" data-mult="0.82">195/65 R15</option>
+                <option value="205/55 R16" data-mult="1.00" selected>205/55 R16</option>
+                <option value="205/45 R17" data-mult="1.08">205/45 R17</option>
+                <option value="225/45 R17" data-mult="1.12">225/45 R17</option>
+                <option value="215/60 R17" data-mult="1.15">215/60 R17</option>
+                <option value="225/40 R18" data-mult="1.24">225/40 R18</option>
+                <option value="235/55 R19" data-mult="1.45">235/55 R19</option>
+                <option value="215/65 R16C" data-mult="1.28">215/65 R16C (Commercial Load)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Brand New vs Part-Worn 5mm+ & Brand Tier -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Tyre Condition
+              </label>
+              <div class="grid grid-cols-2 gap-2 bg-slate-900 p-1 rounded-xl border border-slate-800">
+                <button type="button" id="tyre-cond-new" onclick="setTyreCondition('new')" class="py-2.5 px-2.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition cursor-pointer">
+                  Brand New
+                </button>
+                <button type="button" id="tyre-cond-used" onclick="setTyreCondition('used')" class="py-2.5 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition cursor-pointer">
+                  Part-Worn (5mm+)
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <label for="tyre-quality-tier" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Brand / Quality Tier
+              </label>
+              <select id="tyre-quality-tier" onchange="updateTyreQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+                <option value="budget" data-base="68" data-used="34">Budget / Everyday Reliable</option>
+                <option value="mid" data-base="88" data-used="44" selected>Mid-Range All-Rounder (Hankook / Falken / Nexen)</option>
+                <option value="premium" data-base="118" data-used="56">Premium Flagship (Michelin / Continental / Goodyear)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Quantity & Tyre Spec Type -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Number of Tyres
+              </label>
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" onclick="setTyreQty(1)" data-qty="1" class="tyre-qty-btn py-2.5 rounded-xl text-xs font-extrabold border border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400 transition cursor-pointer">1 Tyre</button>
+                <button type="button" onclick="setTyreQty(2)" data-qty="2" class="tyre-qty-btn py-2.5 rounded-xl text-xs font-extrabold border border-amber-400 bg-amber-500/15 text-amber-300 transition cursor-pointer">2 (Axle Pair)</button>
+                <button type="button" onclick="setTyreQty(4)" data-qty="4" class="tyre-qty-btn py-2.5 rounded-xl text-xs font-extrabold border border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400 transition cursor-pointer">4 (Full Set)</button>
+              </div>
+            </div>
+
+            <div>
+              <label for="tyre-spec-type" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                Tyre Type / Casing
+              </label>
+              <select id="tyre-spec-type" onchange="updateTyreQuote()" class="w-full bg-slate-900 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-3 text-sm text-white outline-none">
+                <option value="summer" data-add="0" selected>Standard Summer / Touring</option>
+                <option value="allseason" data-add="12">All-Season / Extra Load XL (+£12/tyre)</option>
+                <option value="runflat" data-add="18">Run-Flat Reinforced Casing (+£18/tyre)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Wheel Alignment & TPMS Options -->
+          <div class="grid sm:grid-cols-2 gap-3 pt-1">
+            <label class="flex items-center gap-2.5 bg-slate-900/90 border border-slate-800 rounded-xl p-3 cursor-pointer text-xs text-slate-200">
+              <input id="tyre-laser-tracking" type="checkbox" onchange="updateTyreQuote()" class="w-4 h-4 accent-amber-500 rounded" />
+              <span><strong>4-Wheel Laser Tracking</strong> (+£35.00)</span>
+            </label>
+            <label class="flex items-center gap-2.5 bg-slate-900/90 border border-slate-800 rounded-xl p-3 cursor-pointer text-xs text-slate-200">
+              <input id="tyre-tpms-check" type="checkbox" checked onchange="updateTyreQuote()" class="w-4 h-4 accent-amber-500 rounded" />
+              <span><strong>Digital Balancing &amp; New Valves</strong> (Free)</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Live Tyre Quote Card -->
+        <div class="lg:col-span-5 bg-slate-950 border border-amber-500/40 rounded-2xl p-5 sm:p-7 shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Tyre &amp; Balancing Quote</span>
+              <span id="tyre-summary-size" class="text-xs font-bold text-amber-300 bg-amber-500/10 border border-amber-500/25 px-2.5 py-0.5 rounded-full">
+                205/55 R16 • Brand New
+              </span>
+            </div>
+
+            <p id="tyre-summary-vehicle" class="text-xs text-slate-400 mb-2">VW Golf / Ford Focus (205/55 R16)</p>
+
+            <div class="flex items-baseline gap-2 mb-5">
+              <span id="tyre-total-price" class="text-4xl sm:text-5xl font-black text-white">£176.00</span>
+              <span id="tyre-per-corner" class="text-xs text-slate-400">(£88.00 / tyre fitted)</span>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2 text-xs sm:text-sm mb-6">
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Tyres (<span id="tyre-qty-count">2</span>x) &amp; spec:</span>
+                <span id="tyre-subtotal-cost" class="font-semibold text-white">£176.00</span>
+              </div>
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Digital Wheel Balancing &amp; Valves:</span>
+                <span class="font-semibold text-emerald-400">FREE (Included)</span>
+              </div>
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">4-Wheel Laser Tracking:</span>
+                <span id="tyre-tracking-cost" class="font-semibold text-white">£0.00</span>
+              </div>
+              <div class="flex justify-between text-slate-300">
+                <span class="text-slate-400">Old Tyre Eco-Disposal:</span>
+                <span class="font-semibold text-emerald-400">FREE (Included)</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" onclick="openTyreBookingModal()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3.5 px-5 rounded-xl text-sm transition shadow-lg shadow-amber-500/20 cursor-pointer">
+            Book Tyre Fitting Appointment →
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY HK TRADING SOLUTIONS LTD SECTION -->
+  <section id="why-hk" class="py-14 sm:py-16 bg-slate-950 border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Melton Mowbray Workshop &amp; Recovery</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1.5">
+          Straight Answers, Proper Kit, Local Accountability
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 font-black flex items-center justify-center mb-4">01</div>
+          <h3 class="text-lg font-bold text-white mb-2">Direct Flatbed — No Middlemen</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            When you call HK TRADING SOLUTIONS LTD, you deal directly with our local Melton Mowbray team and save £20 when your car goes onto our workshop ramp.
+          </p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 font-black flex items-center justify-center mb-4">02</div>
+          <h3 class="text-lg font-bold text-white mb-2">Clear Parts &amp; Labour Choices</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            Compare Premium Aftermarket and Genuine OEM parts upfront with transparent labour estimates and zero surprise add-ons.
+          </p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 font-black flex items-center justify-center mb-4">03</div>
+          <h3 class="text-lg font-bold text-white mb-2">New &amp; Checked Part-Worn Tyres</h3>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            Every tyre fitted includes electronic wheel balancing and pressure-checked valves, whether you choose brand-new rubber or inspected 5mm+ part-worn stock.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATIVE, CLEAN & STRUCTURED DARK-SLATE FOOTER -->
+  <footer class="relative bg-[#0B1120] text-slate-300 border-t border-slate-800/90 overflow-hidden">
+    <!-- Subtle Top Accent Glow Line -->
+    <div class="h-1 w-full bg-gradient-to-r from-emerald-500 via-amber-400 to-emerald-500 opacity-85"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12 border-b border-slate-800/80">
+
+        <!-- Column 1: Brand & 24/7 Emergency Recovery Pill (5 Cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          <a href="#top" class="inline-flex items-center gap-3.5 group">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-slate-950 font-black text-base shadow-lg shadow-amber-500/20">
+              HK
+            </div>
+            <div>
+              <span class="block font-extrabold text-white tracking-tight text-base sm:text-lg leading-tight">
+                HK TRADING SOLUTIONS LTD
+              </span>
+              <span class="block text-[11px] text-amber-400 font-semibold uppercase tracking-wider mt-0.5">
+                24/7 Breakdown Recovery • Repairs • Tyres
+              </span>
+            </div>
+          </a>
+
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-md">
+            Upfront, honest instant pricing for 24/7 flatbed vehicle recovery, mechanical repairs, and precision tyre fitting across Melton Mowbray &amp; Leicestershire—with zero hidden callout surprises.
+          </p>
+
+          <!-- 24/7 Emergency Recovery Callout Pill -->
+          <div class="inline-flex flex-wrap items-center gap-3 bg-[#0F172A] border border-emerald-500/35 rounded-2xl px-4 py-3 shadow-lg">
+            <span class="inline-flex items-center gap-2 text-xs font-bold text-emerald-400">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              24/7 Emergency Recovery:
+            </span>
+            <button type="button" onclick="openRecoveryModal()" class="text-sm font-black text-white hover:text-amber-400 transition cursor-pointer">
+              01664 550 999
+            </button>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Estimators (3 Cols) -->
+        <div class="lg:col-span-3 space-y-4">
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-amber-400">
+            Quick Estimators
+          </h3>
+          <ul class="space-y-3 text-xs sm:text-sm">
+            <li>
+              <button type="button" onclick="selectMainTabAndScroll('recovery')" class="group flex items-center gap-2.5 text-slate-300 hover:text-amber-400 transition text-left cursor-pointer">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 group-hover:scale-125 transition-transform"></span>
+                <span>24/7 Vehicle Recovery Estimator</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" onclick="selectMainTabAndScroll('repair')" class="group flex items-center gap-2.5 text-slate-300 hover:text-amber-400 transition text-left cursor-pointer">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-400 group-hover:scale-125 transition-transform"></span>
+                <span>Garage Repair, Parts &amp; Labour</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" onclick="selectMainTabAndScroll('tyres')" class="group flex items-center gap-2.5 text-slate-300 hover:text-amber-400 transition text-left cursor-pointer">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 group-hover:scale-125 transition-transform"></span>
+                <span>Tyre Change &amp; Wheel Balancing</span>
+              </button>
+            </li>
+            <li class="pt-1">
+              <button type="button" onclick="openRecoveryModal()" class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 hover:text-amber-300 transition cursor-pointer">
+                <span>Request Immediate Flatbed Dispatch</span>
+                <span>→</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Workshop & Hours (4 Cols) -->
+        <div class="lg:col-span-4 space-y-4">
+          <h3 class="text-xs font-extrabold uppercase tracking-widest text-amber-400">
+            Workshop &amp; Hours
+          </h3>
+
+          <div class="bg-[#0F172A] border border-slate-800 rounded-2xl p-4 space-y-3 text-xs">
+            <div class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+              <div>
+                <span class="block font-bold text-white">Melton Mowbray Workshop</span>
+                <span class="text-slate-400">135–149 Thorpe Road, Melton Mowbray, Leicestershire, LE13 1SF</span>
+              </div>
+            </div>
+
+            <div class="border-t border-slate-800/80 pt-2.5 space-y-1.5 text-slate-300">
+              <div class="flex justify-between">
+                <span class="text-slate-400">Mon – Fri:</span>
+                <span class="font-semibold text-white">8:00 AM – 6:00 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Saturday:</span>
+                <span class="font-semibold text-white">8:30 AM – 2:00 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Sunday:</span>
+                <span class="font-semibold text-emerald-400">Emergency Recovery Only</span>
+              </div>
+            </div>
+
+            <div class="border-t border-slate-800/80 pt-2.5 flex items-center justify-between">
+              <span class="text-slate-400">24/7 Recovery Dispatch:</span>
+              <span class="font-extrabold text-amber-400">01664 550 999</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Coverage & Trust Strip -->
+      <div class="pt-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-xs text-slate-400">
+        <div class="space-y-1">
+          <p class="text-slate-300 font-medium">
+            <span class="text-amber-400 font-bold">Service Coverage:</span> Melton Mowbray, Oakham, Rutland, Leicester, Grantham, Loughborough &amp; A1/M1
+          </p>
+          <p class="text-[11px] text-slate-500">
+            Registered UK Business • VAT Registered • Online estimates are guide prices prior to physical vehicle inspection.
+          </p>
+        </div>
+
+        <div class="text-slate-400 font-medium shrink-0">
+          © 2026 HK TRADING SOLUTIONS LTD. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: 24/7 RECOVERY DISPATCH -->
+  <div id="modal-recovery" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl animate-fade-up">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3.5 mb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">24/7 Flatbed Dispatch</span>
+          <h3 class="text-lg font-extrabold text-white">Request Recovery Truck</h3>
+        </div>
+        <button type="button" onclick="closeModal('modal-recovery')" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 mb-4 flex items-center justify-between">
+        <div>
+          <span class="block text-[11px] text-slate-400">Estimated Recovery Quote</span>
+          <span id="modal-rec-quote-summary" class="text-sm font-bold text-white">12 mi • £73.20</span>
+        </div>
+        <span class="text-xs font-bold text-emerald-400 bg-emerald-500/15 px-2.5 py-1 rounded-full">Priority Queue</span>
+      </div>
+
+      <form onsubmit="submitRecoveryDispatch(event)" class="space-y-3.5">
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Breakdown Location / Postcode / Road</label>
+          <input type="text" id="dispatch-location" required placeholder="e.g. A606 near Burton Lazars or LE14 2AB" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Your Name</label>
+            <input type="text" id="dispatch-name" required placeholder="e.g. Liam Carter" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Mobile Number</label>
+            <input type="tel" id="dispatch-phone" required placeholder="07700 900123" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+          </div>
+        </div>
+        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3 rounded-xl text-sm transition cursor-pointer">
+          Confirm Recovery Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 2: REPAIR BOOKING -->
+  <div id="modal-repair" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl animate-fade-up">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3.5 mb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Melton Mowbray Workshop</span>
+          <h3 class="text-lg font-extrabold text-white">Book Repair Appointment</h3>
+        </div>
+        <button type="button" onclick="closeModal('modal-repair')" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 mb-4">
+        <span class="block text-[11px] text-slate-400">Selected Estimate</span>
+        <span id="modal-rep-quote-summary" class="text-sm font-bold text-amber-400">VW Golf • £274.39</span>
+      </div>
+
+      <form onsubmit="submitRepairBooking(event)" class="space-y-3.5">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Preferred Day</label>
+            <select id="rep-booking-day" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3 py-2.5 text-sm text-white outline-none">
+              <option>Tomorrow Morning (08:30)</option>
+              <option>Tomorrow Afternoon (13:30)</option>
+              <option>This Thursday</option>
+              <option>This Friday</option>
+              <option>Saturday Morning</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Your Name</label>
+            <input type="text" id="rep-booking-name" required placeholder="e.g. Hannah Patel" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Phone or Email</label>
+          <input type="text" id="rep-booking-contact" required placeholder="07700 900789" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+        </div>
+        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3 rounded-xl text-sm transition cursor-pointer">
+          Request Workshop Slot
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 3: TYRE FITTING APPOINTMENT -->
+  <div id="modal-tyre" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl animate-fade-up">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3.5 mb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Tyres &amp; Wheel Balancing</span>
+          <h3 class="text-lg font-extrabold text-white">Book Tyre Fitting Appointment</h3>
+        </div>
+        <button type="button" onclick="closeModal('modal-tyre')" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold cursor-pointer">✕</button>
+      </div>
+
+      <div class="bg-slate-950 border border-slate-800 rounded-xl p-3.5 mb-4">
+        <span class="block text-[11px] text-slate-400">Tyre &amp; Balancing Quote</span>
+        <span id="modal-tyre-quote-summary" class="text-sm font-bold text-amber-400">2x 205/55 R16 • £176.00</span>
+      </div>
+
+      <form onsubmit="submitTyreBooking(event)" class="space-y-3.5">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Fitting Slot</label>
+            <select id="tyre-booking-slot" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3 py-2.5 text-sm text-white outline-none">
+              <option>Today Afternoon (15:00)</option>
+              <option>Tomorrow Morning (09:00)</option>
+              <option>Tomorrow Afternoon (14:00)</option>
+              <option>Saturday Morning (09:30)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1">Your Name</label>
+            <input type="text" id="tyre-booking-name" required placeholder="e.g. Gareth Davies" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Phone Number</label>
+          <input type="tel" id="tyre-booking-phone" required placeholder="07700 900555" class="w-full bg-slate-950 border border-slate-700 focus:border-amber-400 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+        </div>
+        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3 rounded-xl text-sm transition cursor-pointer">
+          Confirm Tyre Fitting Appointment
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // STATE VARIABLES
+    // =========================================================================
+    let activeRecoveryPresetLabel = 'Custom';
+    let partsTier = 'aftermarket'; // 'aftermarket' | 'oem'
+    let tyreCondition = 'new';     // 'new' | 'used'
+    let tyreQty = 2;               // 1 | 2 | 4
+    let currentSlideIdx = 0;
+    let slideshowTimer = null;
+
+    const slideCaptions = [
+      '24/7 Flatbed Recovery • Melton Mowbray & A1/M1',
+      'Workshop Repairs & Diagnostics • Thorpe Road, LE13',
+      'New & Part-Worn Tyres • Digital Wheel Balancing Included'
+    ];
+
+    // =========================================================================
+    // 1. HERO PHOTOGRAPHY SLIDESHOW CONTROLLER
+    // =========================================================================
+    function goToSlide(index) {
+      const layers = document.querySelectorAll('#hero-slideshow-layers .hero-slide-layer');
+      const dots = document.querySelectorAll('.hero-dot');
+      const captionEl = document.getElementById('slideshow-caption');
+      if (!layers.length) return;
+
+      currentSlideIdx = ((index % layers.length) + layers.length) % layers.length;
+
+      layers.forEach((layer, idx) => {
+        if (idx === currentSlideIdx) {
+          layer.classList.remove('opacity-0');
+          layer.classList.add('opacity-100');
+        } else {
+          layer.classList.remove('opacity-100');
+          layer.classList.add('opacity-0');
+        }
+      });
+
+      dots.forEach((dot, idx) => {
+        if (idx === currentSlideIdx) {
+          dot.className = 'hero-dot w-2.5 h-2.5 rounded-full bg-amber-400 scale-110 transition-all cursor-pointer';
+        } else {
+          dot.className = 'hero-dot w-2.5 h-2.5 rounded-full bg-slate-500 hover:bg-slate-300 transition-all cursor-pointer';
+        }
+      });
+
+      if (captionEl && slideCaptions[currentSlideIdx]) {
+        captionEl.textContent = slideCaptions[currentSlideIdx];
+      }
+
+      restartSlideshowInterval();
+    }
+
+    function restartSlideshowInterval() {
+      if (slideshowTimer) clearInterval(slideshowTimer);
+      slideshowTimer = setInterval(() => {
+        goToSlide(currentSlideIdx + 1);
+      }, 5500);
+    }
+
+    // =========================================================================
+    // 2. MAIN SERVICE TAB SWITCHER
+    // =========================================================================
+    function switchMainTab(tabName) {
+      const tabs = ['recovery', 'repair', 'tyres'];
+      tabs.forEach(name => {
+        const btn = document.getElementById(`tab-btn-${name}`);
+        const panel = document.getElementById(`panel-${name}`);
+        const isActive = name === tabName;
+
+        if (btn) {
+          btn.setAttribute('aria-selected', String(isActive));
+          btn.className = isActive
+            ? 'flex items-center justify-center gap-2.5 px-4 py-3.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20 cursor-pointer'
+            : 'flex items-center justify-center gap-2.5 px-4 py-3.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-slate-300 hover:text-white hover:bg-slate-900 cursor-pointer';
+        }
+
+        if (panel) {
+          panel.classList.toggle('hidden', !isActive);
+          if (isActive) {
+            panel.classList.remove('animate-fade-up');
+            void panel.offsetWidth;
+            panel.classList.add('animate-fade-up');
+          }
+        }
+      });
+
+      if (tabName === 'recovery') updateRecoveryQuote();
+      if (tabName === 'repair') updateRepairQuote();
+      if (tabName === 'tyres') updateTyreQuote();
+    }
+
+    function selectMainTabAndScroll(tabName) {
+      switchMainTab(tabName);
+      const workspace = document.getElementById('estimator-workspace');
+      if (workspace) {
+        workspace.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // =========================================================================
+    // 3. TAB 1: 24/7 RECOVERY ESTIMATOR LOGIC
+    // =========================================================================
+    function handleDistanceSliderInput() {
+      activeRecoveryPresetLabel = 'Custom';
+      updateRecoveryQuote();
+    }
+
+    function setRecoveryPreset(label, miles) {
+      const slider = document.getElementById('rec-distance-range');
+      if (!slider) return;
+      slider.value = miles;
+      activeRecoveryPresetLabel = label;
+      updateRecoveryQuote();
+    }
+
+    function updateRecoveryQuote() {
+      const slider = document.getElementById('rec-distance-range');
+      const vehicleSelect = document.getElementById('rec-vehicle-type');
+      const winchSelect = document.getElementById('rec-winch-status');
+      const timeSelect = document.getElementById('rec-time-band');
+      const discountCb = document.getElementById('rec-repair-discount');
+
+      if (!slider || !vehicleSelect || !winchSelect || !timeSelect || !discountCb) return;
+
+      const miles = parseInt(slider.value, 10) || 12;
+      const vehOpt = vehicleSelect.options[vehicleSelect.selectedIndex];
+      const winchOpt = winchSelect.options[winchSelect.selectedIndex];
+      const timeOpt = timeSelect.options[timeSelect.selectedIndex];
+
+      const baseFee = parseFloat(vehOpt.dataset.base || '65');
+      const perMile = parseFloat(vehOpt.dataset.rate || '2.35');
+      const winchFee = parseFloat(winchOpt.dataset.fee || '0');
+      const timeMult = parseFloat(timeOpt.dataset.mult || '1.0');
+
+      const baseAndMiles = baseFee + (miles * perMile);
+      const preMultiplier = baseAndMiles + winchFee;
+      const timeAdjustment = preMultiplier * (timeMult - 1.0);
+      const discountAmount = discountCb.checked ? 20.0 : 0.0;
+      const total = Math.max(45, preMultiplier + timeAdjustment - discountAmount);
+
+      document.getElementById('rec-distance-label').textContent = `${miles} ${miles === 1 ? 'mile' : 'miles'}`;
+      document.getElementById('rec-miles-summary').textContent = String(miles);
+      document.getElementById('rec-location-tag').textContent = activeRecoveryPresetLabel.includes('(')
+        ? activeRecoveryPresetLabel
+        : `${activeRecoveryPresetLabel} (${miles} mi)`;
+      document.getElementById('rec-base-mileage-cost').textContent = `£${baseAndMiles.toFixed(2)}`;
+      document.getElementById('rec-winch-cost').textContent = `£${winchFee.toFixed(2)}`;
+      document.getElementById('rec-time-cost').textContent = `${timeAdjustment >= 0 ? '+' : ''}£${timeAdjustment.toFixed(2)}`;
+      document.getElementById('rec-total-price').textContent = `£${total.toFixed(2)}`;
+
+      const discountRow = document.getElementById('rec-discount-row');
+      if (discountRow) {
+        discountRow.classList.toggle('hidden', !discountCb.checked);
+      }
+
+      const modalSummary = document.getElementById('modal-rec-quote-summary');
+      if (modalSummary) {
+        modalSummary.textContent = `${miles} mi • £${total.toFixed(2)} (${vehOpt.text.split('(')[0].trim()})`;
+      }
+    }
+
+    // =========================================================================
+    // 4. TAB 2: GARAGE REPAIR, PARTS & LABOUR ESTIMATOR LOGIC
+    // =========================================================================
+    function setPartsTier(tier) {
+      partsTier = tier;
+      const afterBtn = document.getElementById('parts-tier-aftermarket');
+      const oemBtn = document.getElementById('parts-tier-oem');
+      const badge = document.getElementById('rep-tier-badge');
+
+      if (afterBtn && oemBtn) {
+        if (tier === 'aftermarket') {
+          afterBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition cursor-pointer';
+          oemBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition cursor-pointer';
+          if (badge) badge.textContent = 'Premium Aftermarket';
+        } else {
+          oemBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition cursor-pointer';
+          afterBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition cursor-pointer';
+          if (badge) badge.textContent = 'Genuine OEM Spec';
+        }
+      }
+      updateRepairQuote();
+    }
+
+    function simulateVrmLookup() {
+      const input = document.getElementById('rep-vrm-input');
+      const feedback = document.getElementById('rep-vrm-feedback');
+      const modelSelect = document.getElementById('rep-vehicle-model');
+      if (!input || !feedback || !modelSelect) return;
+
+      const cleanVrm = input.value.trim().toUpperCase();
+      if (!cleanVrm) {
+        showToast('Please enter a UK registration plate first.');
+        return;
+      }
+
+      const presets = ['golf', 'fiesta', 'qashqai', 'bmw3', 'merc-c', 'transit'];
+      const charSum = cleanVrm.split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+      const chosenValue = presets[charSum % presets.length];
+      modelSelect.value = chosenValue;
+
+      const selectedOpt = modelSelect.options[modelSelect.selectedIndex];
+      feedback.textContent = `Matched ${cleanVrm} → ${selectedOpt.dataset.label} (vehicle profile loaded).`;
+      feedback.className = 'text-xs text-emerald-400 font-medium mt-2';
+      updateRepairQuote();
+      showToast(`Plate ${cleanVrm} matched to ${selectedOpt.dataset.label}.`);
+    }
+
+    function updateRepairQuote() {
+      const modelSelect = document.getElementById('rep-vehicle-model');
+      const areaSelect = document.getElementById('rep-area-select');
+      if (!modelSelect || !areaSelect) return;
+
+      const modelOpt = modelSelect.options[modelSelect.selectedIndex];
+      const areaOpt = areaSelect.options[areaSelect.selectedIndex];
+
+      const modelMult = parseFloat(modelOpt.dataset.mult || '1.0');
+      const baseParts = parseFloat(areaOpt.dataset.parts || '0');
+      const baseHours = parseFloat(areaOpt.dataset.hours || '1.0');
+      const tierMult = partsTier === 'oem' ? 1.32 : 1.05;
+      const hourlyRate = 65.0;
+
+      const partsCost = baseParts * modelMult * tierMult;
+      const hoursAdjusted = Number((baseHours * (0.85 + modelMult * 0.15)).toFixed(1));
+      const labourCost = hoursAdjusted * hourlyRate;
+      const total = partsCost + labourCost;
+
+      document.getElementById('rep-selected-vehicle-label').textContent = `${modelOpt.dataset.label} • ${areaOpt.dataset.name}`;
+      document.getElementById('rep-parts-cost').textContent = `£${partsCost.toFixed(2)}`;
+      document.getElementById('rep-hours-label').textContent = hoursAdjusted.toFixed(1);
+      document.getElementById('rep-labour-cost').textContent = `£${labourCost.toFixed(2)}`;
+      document.getElementById('rep-total-price').textContent = `£${total.toFixed(2)}`;
+
+      const modalSummary = document.getElementById('modal-rep-quote-summary');
+      if (modalSummary) {
+        modalSummary.textContent = `${modelOpt.dataset.label} • ${areaOpt.dataset.name} — £${total.toFixed(2)}`;
+      }
+    }
+
+    // =========================================================================
+    // 5. TAB 3: TYRE CHANGE & WHEEL BALANCING ESTIMATOR LOGIC
+    // =========================================================================
+    function applyTyreAutoSuggest() {
+      const vehSelect = document.getElementById('tyre-vehicle-model');
+      const sizeSelect = document.getElementById('tyre-size-select');
+      if (!vehSelect || !sizeSelect) return;
+
+      const suggestedSize = vehSelect.value;
+      const matchingOption = Array.from(sizeSelect.options).find(opt => opt.value === suggestedSize);
+      if (matchingOption) {
+        sizeSelect.value = suggestedSize;
+      }
+      updateTyreQuote();
+    }
+
+    function setTyreCondition(cond) {
+      tyreCondition = cond;
+      const newBtn = document.getElementById('tyre-cond-new');
+      const usedBtn = document.getElementById('tyre-cond-used');
+
+      if (newBtn && usedBtn) {
+        if (cond === 'new') {
+          newBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition cursor-pointer';
+          usedBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition cursor-pointer';
+        } else {
+          usedBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition cursor-pointer';
+          newBtn.className = 'py-2.5 px-2.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition cursor-pointer';
+        }
+      }
+      updateTyreQuote();
+    }
+
+    function setTyreQty(qty) {
+      tyreQty = qty;
+      document.querySelectorAll('.tyre-qty-btn').forEach(btn => {
+        const btnQty = parseInt(btn.dataset.qty, 10);
+        if (btnQty === qty) {
+          btn.className = 'tyre-qty-btn py-2.5 rounded-xl text-xs font-extrabold border border-amber-400 bg-amber-500/15 text-amber-300 transition cursor-pointer';
+        } else {
+          btn.className = 'tyre-qty-btn py-2.5 rounded-xl text-xs font-extrabold border border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400 transition cursor-pointer';
+        }
+      });
+      updateTyreQuote();
+    }
+
+    function updateTyreQuote() {
+      const vehSelect = document.getElementById('tyre-vehicle-model');
+      const sizeSelect = document.getElementById('tyre-size-select');
+      const tierSelect = document.getElementById('tyre-quality-tier');
+      const specSelect = document.getElementById('tyre-spec-type');
+      const trackingCb = document.getElementById('tyre-laser-tracking');
+
+      if (!vehSelect || !sizeSelect || !tierSelect || !specSelect || !trackingCb) return;
+
+      const vehOpt = vehSelect.options[vehSelect.selectedIndex];
+      const sizeOpt = sizeSelect.options[sizeSelect.selectedIndex];
+      const tierOpt = tierSelect.options[tierSelect.selectedIndex];
+      const specOpt = specSelect.options[specSelect.selectedIndex];
+
+      const sizeMult = parseFloat(sizeOpt.dataset.mult || '1.0');
+      const rawUnitPrice = tyreCondition === 'new'
+        ? parseFloat(tierOpt.dataset.base || '88')
+        : parseFloat(tierOpt.dataset.used || '44');
+      const specAdd = parseFloat(specOpt.dataset.add || '0');
+
+      const unitPrice = (rawUnitPrice * sizeMult) + specAdd;
+      const tyresSubtotal = unitPrice * tyreQty;
+      const trackingFee = trackingCb.checked ? 35.0 : 0.0;
+      const total = tyresSubtotal + trackingFee;
+
+      const condLabel = tyreCondition === 'new' ? 'Brand New' : 'Part-Worn (5mm+)';
+
+      document.getElementById('tyre-summary-vehicle').textContent = vehOpt.dataset.label;
+      document.getElementById('tyre-summary-size').textContent = `${sizeOpt.value} • ${condLabel}`;
+      document.getElementById('tyre-qty-count').textContent = String(tyreQty);
+      document.getElementById('tyre-subtotal-cost').textContent = `£${tyresSubtotal.toFixed(2)}`;
+      document.getElementById('tyre-tracking-cost').textContent = `£${trackingFee.toFixed(2)}`;
+      document.getElementById('tyre-total-price').textContent = `£${total.toFixed(2)}`;
+      document.getElementById('tyre-per-corner').textContent = `(£${unitPrice.toFixed(2)} / tyre fitted)`;
+
+      const modalSummary = document.getElementById('modal-tyre-quote-summary');
+      if (modalSummary) {
+        modalSummary.textContent = `${tyreQty}x ${sizeOpt.value} (${condLabel}) — £${total.toFixed(2)}`;
+      }
+    }
+
+    // =========================================================================
+    // 6. MODALS & TOAST NOTIFICATIONS
+    // =========================================================================
+    function openModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal(modalId) {
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openRecoveryModal() {
+      updateRecoveryQuote();
+      openModal('modal-recovery');
+    }
+
+    function openRepairBookingModal() {
+      updateRepairQuote();
+      openModal('modal-repair');
+    }
+
+    function openTyreBookingModal() {
+      updateTyreQuote();
+      openModal('modal-tyre');
+    }
+
+    function submitRecoveryDispatch(e) {
+      e.preventDefault();
+      const loc = document.getElementById('dispatch-location').value.trim();
+      const name = document.getElementById('dispatch-name').value.trim();
+      closeModal('modal-recovery');
+      e.target.reset();
+      showToast(`Recovery request logged for ${name} at ${loc}. HK TRADING SOLUTIONS LTD dispatch team is alerted.`);
+    }
+
+    function submitRepairBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('rep-booking-name').value.trim();
+      const day = document.getElementById('rep-booking-day').value;
+      closeModal('modal-repair');
+      e.target.reset();
+      showToast(`Workshop slot requested for ${name} (${day}) at our Melton Mowbray garage.`);
+    }
+
+    function submitTyreBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('tyre-booking-name').value.trim();
+      const slot = document.getElementById('tyre-booking-slot').value;
+      closeModal('modal-tyre');
+      e.target.reset();
+      showToast(`Tyre fitting & balancing slot requested for ${name} (${slot}).`);
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto bg-slate-900 border border-amber-500/50 text-white px-4 py-3.5 rounded-xl shadow-2xl flex items-start gap-3 animate-fade-up';
+      toast.innerHTML = `
+        <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xs font-black shrink-0 mt-0.5">✓</span>
+        <p class="text-xs sm:text-sm text-slate-100 leading-snug flex-1">${message}</p>
+      `;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transition = 'opacity 0.25s ease';
+        setTimeout(() => toast.remove(), 250);
+      }, 4500);
+    }
+
+    window.addEventListener('click', (e) => {
+      ['modal-recovery', 'modal-repair', 'modal-tyre'].forEach(id => {
+        if (e.target && e.target.id === id) closeModal(id);
+      });
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['modal-recovery', 'modal-repair', 'modal-tyre'].forEach(closeModal);
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      restartSlideshowInterval();
+      switchMainTab('recovery');
+      updateRecoveryQuote();
+      updateRepairQuote();
+      updateTyreQuote();
+    });
+  </script>
+</body>
+</html>
